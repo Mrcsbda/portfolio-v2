@@ -16,9 +16,9 @@ export const OtherProjects = () => {
 
   const projects = [
     {
-      title: "NOC",
-      technologies: ["Node Js", "MongoDB", "PostgreSQL"],
-      link: "https://github.com/Mrcsbda/network-operation-center-app",
+      title: "Task Tracker CLI",
+      technologies: ["Node Js", "Filesystem", "Jest"],
+      link: "https://github.com/Mrcsbda/task-tracker-cli",
       icon: IconAiGateway,
     },
     {
