@@ -13,11 +13,20 @@ export const ProjectsSection = () => {
 
   const projectsMeta = [
     {
+      project: "íkualo",
+      screens: [
+        "https://res.cloudinary.com/dd3qzm4in/image/upload/v1797270449/WhatsApp_Image_2026-12-14_at_12.46.23_qgekh2.jpg",
+        "https://res.cloudinary.com/dd3qzm4in/image/upload/v1797270449/WhatsApp_Image_2026-12-14_at_12.46.23_2_hzpvkf.jpg",
+      ],
+      number: "01",
+      technologies: ["React Native", "TypeScript", "Zustand", "WebSockets"],
+    },
+    {
       project: "Dicing S.A.S.",
       demo: "https://www.dicing.com.co/",
       image:
         "https://res.cloudinary.com/dd3qzm4in/image/upload/v1788298875/Captura_de_pantalla_2026-09-01_a_las_4.40.53_p._m._oazmoa.png",
-      number: "01",
+      number: "02",
       technologies: ["Vue.js", "Pinia", "Firebase", "Cloudinary"],
     },
     {
@@ -26,17 +35,8 @@ export const ProjectsSection = () => {
       code: "https://github.com/Mrcsbda/Emosync",
       image:
         "https://res.cloudinary.com/dd3qzm4in/image/upload/v1788298971/Captura_de_pantalla_2026-09-01_a_las_4.42.34_p._m._hwgkku.png",
-      number: "02",
-      technologies: ["React", "Redux", "Firebase", "Cloudinary"],
-    },
-    {
-      project: "Petshop",
-      demo: "https://mrcsbda.github.io/Ecommerce/",
-      code: "https://github.com/Mrcsbda/Ecommerce",
-      image:
-        "https://res.cloudinary.com/dd3qzm4in/image/upload/v1788298918/Captura_de_pantalla_2026-09-01_a_las_4.41.41_p._m._hfufho.png",
       number: "03",
-      technologies: ["HTLM", "CSS", "JavaScript"],
+      technologies: ["React", "Redux", "Firebase", "Cloudinary"],
     },
   ];
 

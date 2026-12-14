@@ -3,15 +3,16 @@ import { useTranslation } from "react-i18next";
 //ICONS
 import { IconArrowUpRight, IconCode } from "@tabler/icons-react";
 //COMPONENTS
-import { AppText } from "@app/components";
+import { AppBtnContained, AppText } from "@app/components";
 //CSS
 import "./ProjectInfo.css";
 
 interface IData {
   project: string;
-  demo: string;
+  demo?: string;
   code?: string;
-  image: string;
+  image?: string;
+  screens?: string[];
   subtitleKey: string;
   descriptionKey: string;
   number: string;
@@ -27,11 +28,25 @@ export const ProjectsInfo = ({ data }: IProjectsInfoProps) => {
 
   return (
     <div className="project-info">
-      <img
-        src={data.image}
-        alt={data.project}
-        className="project-info__image"
-      />
+      {data.screens ? (
+        <div className="project-info__screens">
+          {data.screens.map((screen, index) => (
+            <img
+              key={screen}
+              src={screen}
+              alt={`${data.project} ${index + 1}`}
+              loading="lazy"
+              className="project-info__screen"
+            />
+          ))}
+        </div>
+      ) : (
+        <img
+          src={data.image}
+          alt={data.project}
+          className="project-info__image"
+        />
+      )}
       <div className="project-info__content">
         <AppText
           tag="h3"
@@ -68,26 +83,24 @@ export const ProjectsInfo = ({ data }: IProjectsInfoProps) => {
           type={"description"}
           children={t(data.descriptionKey)}
         />
-        <div className="project-info__links">
-          <a
-            href={data.demo}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="project-info__link-demo"
-          >
-            <IconArrowUpRight stroke={2} width={16} /> <span>Demo</span>
-          </a>
-          {data.code && (
-            <a
-              href={data.code}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="project-info__link-code"
-            >
-              <IconCode stroke={2} width={16} /> <span>Code</span>
-            </a>
-          )}
-        </div>
+        {(data.demo || data.code) && (
+          <div className="project-info__links">
+            {data.demo && (
+              <AppBtnContained
+                onClick={() => window.open(data.demo, "_blank", "noopener")}
+                text={t("DEMO")}
+                icon={<IconArrowUpRight stroke={2} size={16} />}
+              />
+            )}
+            {data.code && (
+              <AppBtnContained
+                onClick={() => window.open(data.code, "_blank", "noopener")}
+                text={t("CODE")}
+                icon={<IconCode stroke={2} size={16} />}
+              />
+            )}
+          </div>
+        )}
       </div>
     </div>
   );

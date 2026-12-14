@@ -51,34 +51,24 @@
     display: flex;
     gap: 16px;
     margin-top: 14px;
-    padding-top: 10px;
+    padding-top: 24px;
     border-top: 1px solid var(--control);
   }
 
-  .project-info__link-demo,
-  .project-info__link-code {
-    display: inline-flex;
-    align-items: center;
-    gap: 2px;
-    font-weight: 700;
-    font-size: 0.9rem;
-    transition: color 0.3s var(--ease);
-    text-decoration: none;
-  }
+  .project-info__screens {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    width: 100%;
 
-  .project-info__link-demo {
-    color: var(--accent-deep);
-
-    &:hover {
-      color: var(--accent);
-    }
-  }
-
-  .project-info__link-code {
-    color: var(--ink-3);
-
-    &:hover {
-      color: var(--ink);
+    .project-info__screen {
+      flex: 1;
+      min-width: 0;
+      max-width: 220px;
+      height: auto;
+      border-radius: 22px;
+      border: 1px solid var(--glass-brd);
+      box-shadow: var(--shadow-lg);
     }
   }
 }

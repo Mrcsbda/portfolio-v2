@@ -6,8 +6,8 @@ import { AppText } from "@app/components";
 import {
   IconAiGateway,
   IconArrowUpRight,
-  IconListDetails,
   IconMapPins,
+  IconPaw,
 } from "@tabler/icons-react";
 import "./OtherProjects.css";
 
@@ -16,16 +16,16 @@ export const OtherProjects = () => {
 
   const projects = [
     {
+      title: "Petshop",
+      technologies: ["HTML", "CSS", "JavaScript"],
+      link: "https://github.com/Mrcsbda/Ecommerce",
+      icon: IconPaw,
+    },
+    {
       title: "Task Tracker CLI",
       technologies: ["Node Js", "Filesystem", "Jest"],
       link: "https://github.com/Mrcsbda/task-tracker-cli",
       icon: IconAiGateway,
-    },
-    {
-      title: "Multi step form",
-      technologies: ["React"],
-      link: "https://github.com/Mrcsbda/Multi-step-form",
-      icon: IconListDetails,
     },
     {
       title: "RedEAmerica",
